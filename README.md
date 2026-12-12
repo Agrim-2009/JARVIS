@@ -21,7 +21,6 @@ The goal is to gradually develop it into a personal AI ecosystem with desktop an
 - Local processing without requiring a paid AI API.
 
 ## Technology Stack
-
 | Component | Technology |
 |---|---|
 | Frontend | React |
